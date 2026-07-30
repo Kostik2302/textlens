@@ -1,0 +1,11 @@
+services:
+  textlens:
+    build: .
+    ports:
+      - "8061:8080"
+    volumes:
+      - text-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  text-data:
